@@ -1,0 +1,20 @@
+Vector Stores and Answer Generation
+
+A vector store is a database built for one job: finding the vectors closest
+to a query vector. It stores each embedding together with the original text
+and metadata such as the source file name and the chunk index. Metadata is
+what makes citation possible, because an answer must be able to point back
+to the document it came from.
+
+Similarity search returns the top-k closest chunks. A small k keeps the
+prompt short and focused, while a larger k gives the model more material to
+work with at the risk of including irrelevant passages.
+
+Answer generation is the final step. The question and the retrieved chunks
+are placed into a prompt, and a chat model produces the answer. A well
+written prompt instructs the model to use only the supplied context and to
+admit when the context does not contain the answer.
+
+Returning the answer together with its sources lets a reader verify the
+claim. Sources are collected from the metadata of the retrieved chunks,
+not invented by the model.

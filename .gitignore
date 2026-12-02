@@ -1,0 +1,100 @@
+# --- Python cache / build artifacts -----------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual environments ----------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+.env/
+pythonenv*
+
+# --- Environment variables & secrets ----------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+config.local.*
+
+# --- Generated embeddings / vector databases --------------------------------
+data/processed/*
+!data/processed/.gitkeep
+*.faiss
+*.npy
+*.npz
+*.bin
+*.index
+*.sqlite
+*.sqlite3
+*.duckdb
+chroma_db/
+chroma/
+vector_store/
+qdrant_storage/
+lancedb_data/
+
+# --- Processed / generated data ---------------------------------------------
+data/processed/**
+!data/processed/.gitkeep
+*.log
+logs/
+
+# --- IDE / editor ------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json.example
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS temporary files ------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+~$*
+
+# --- Tooling -----------------------------------------------------------------
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+
+# --- Jupyter -----------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Local model / LM Studio downloads --------------------------------------
+*.gguf
+models/
+
+# --- Personal notes (kept locally, not committed) ----------------------------
+docs/tracker.md
+docs/learning/

@@ -1,0 +1,9 @@
+# AI-Ready Data Pipeline with RAG - minimal scaffold dependencies.
+#
+# Scope: only what is needed to run the project structure tests today.
+# Heavy AI libraries (embedding models, vector databases, LLM clients) are
+# intentionally NOT listed here. Each one will be added to this file when its
+# pipeline stage is actually implemented - see docs/tracker.md.
+
+# Testing
+pytest>=8.0,<9

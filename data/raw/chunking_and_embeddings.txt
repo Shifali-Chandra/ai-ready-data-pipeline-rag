@@ -1,0 +1,21 @@
+Chunking and Embeddings Notes
+
+Chunking is the process of splitting a long document into smaller pieces.
+Chunks are small enough to be embedded as a single vector, yet large enough
+to carry a complete idea. If a chunk is too small it loses meaning; if it
+is too large it mixes several topics and blurs the resulting vector.
+
+Most simple chunking strategies split text by a fixed character or token
+count. A better strategy splits at sentence boundaries and keeps an overlap
+between neighbouring chunks, so a fact that sits on a boundary still appears
+in two chunks.
+
+Embedding is the process of converting text into a list of numbers. Texts
+with similar meaning are mapped to vectors that are close together in
+vector space. Cosine similarity is the usual measure of closeness: it
+returns a value between -1 and 1, where 1 means the vectors point in the
+same direction.
+
+An embedding model must be used consistently. Chunks and queries have to
+be embedded by the same model, otherwise their vectors are not comparable
+and similarity search returns meaningless results.
